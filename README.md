@@ -10,7 +10,7 @@ Entrega de Android del ciclo de DAM (diciembre de 2022). Es una app en Kotlin co
 
 ## Cómo abrirlo
 
-Abre la carpeta en Android Studio, deja que Gradle sincronice y ejecútala en un emulador o en un móvil (`minSdk 21`, `compileSdk 33`). No la he compilado desde el entorno en el que escribí este README.
+Abre la carpeta en Android Studio, deja que Gradle sincronice y ejecútala en un emulador o en un móvil (`minSdk 21`, `compileSdk 33`). GitHub Actions compila la app en cada cambio.
 
 ## Imágenes
 
@@ -30,7 +30,7 @@ Android hand-in from my DAM vocational course (December 2022). A Kotlin app with
 
 ## Opening it
 
-Open the folder in Android Studio, let Gradle sync and run it on an emulator or a phone (`minSdk 21`, `compileSdk 33`). I have not compiled it in the environment where I wrote this README.
+Open the folder in Android Studio, let Gradle sync and run it on an emulator or a phone (`minSdk 21`, `compileSdk 33`). GitHub Actions builds the app on every change.
 
 ## Images
 
